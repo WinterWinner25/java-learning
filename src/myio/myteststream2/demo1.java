@@ -14,7 +14,7 @@ public class demo1 {
         int b2=fis.read();
         System.out.println((char)b2);
 
-        int  b3=fis.read();
+        int b3=fis.read();
         System.out.println((char)b3);
 
         int b4=fis.read();
