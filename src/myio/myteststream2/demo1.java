@@ -3,6 +3,7 @@ package myio.myteststream2;
 import java.io.FileInputStream;
 import java.io.FileNotFoundException;
 import java.io.IOException;
+import java.util.Random;
 
 public class demo1 {
     public static void main(String[] args) throws IOException {
@@ -10,6 +11,7 @@ public class demo1 {
 
         int b1 = fis.read();
         System.out.println((char)b1);
+
 
         int b2=fis.read();
         System.out.println((char)b2);
