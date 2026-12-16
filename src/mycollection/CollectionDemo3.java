@@ -16,6 +16,11 @@ public class CollectionDemo3 {
         while(it.hasNext()){
             System.out.println(it.next());
         }
+
+        Iterator<String> it2=coll.iterator();
+        while(it2.hasNext()){
+            System.out.println(it2.next());
+        }
     }
 }
 
